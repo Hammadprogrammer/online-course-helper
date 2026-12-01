@@ -14,9 +14,9 @@
   letter-spacing: -2px;
   font-size: 34px;
 
-  .a { color: #19695C; }
-  .e { color: #FFC107; transform: translateY(-3px); }
-  .h { color: #19695C; }
+  .a { color: #173A8C; }
+  .e { color: #2553B8; transform: translateY(-3px); }
+  .h { color: #173A8C; }
 }
 
 .text {
@@ -28,8 +28,8 @@
 .top {
   font-size: 19px;
   font-weight: 600;
-  color: #021814;
-  b { font-weight: 700; color: #19695C; }
+  color: #0A1838;
+  b { font-weight: 700; color: #173A8C; }
 }
 
 .bottom {
@@ -40,8 +40,8 @@
 
 .light {
   .mark .a, .mark .h { color: #fff; }
-  .top { color: #fff; b { color: #FFE145; } }
-  .bottom { color: #E0E0E0; }
+  .top { color: #fff; b { color: #fff; } }
+  .bottom { color: #fff; }
 }
 
 .sm {

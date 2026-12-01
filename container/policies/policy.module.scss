@@ -14,7 +14,7 @@
     margin: 28px 0 10px;
     font-size: 24px;
     font-weight: 500;
-    color: #021814;
+    color: #0A1838;
     @media (max-width: 600px) { font-size: 20px; }
   }
 
@@ -29,12 +29,12 @@
   ul { list-style: disc; }
   ol { list-style: decimal; }
 
-  strong { color: #021814; }
+  strong { color: #0A1838; }
 
   a {
-    color: #C2185B;
+    color: #173A8C;
     text-decoration: underline;
-    &:hover { color: #19695C; }
+    &:hover { color: #173A8C; }
   }
 }
 
@@ -47,10 +47,10 @@
   top: 50%;
   width: 0;
   height: 70%;
-  background: #FFC107;
+  background: #6C8FE0;
   border-radius: 2px;
   transform: translateY(-50%);
   transition: width 0.3s;
 }
-.content h2:hover { color: #19695C; padding-left: 12px; }
+.content h2:hover { color: #173A8C; padding-left: 12px; }
 .content h2:hover::before { width: 4px; }

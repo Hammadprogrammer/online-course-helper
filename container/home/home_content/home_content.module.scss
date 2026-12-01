@@ -33,7 +33,7 @@
     font-size: 28px;
     font-weight: 600;
     line-height: 1.3;
-    color: #021814;
+    color: #0A1838;
     @media (max-width: 768px) { font-size: 22px; }
   }
 
@@ -53,8 +53,8 @@
   gap: 24px;
   margin: 10px 0 40px;
   padding: 24px;
-  background: #FFFBE5;
-  border: 2px dashed #FFC107;
+  background: #F4F7FD;
+  border: 2px dashed #6C8FE0;
   border-radius: 12px;
 
   @media (max-width: 768px) { grid-template-columns: 1fr; text-align: center; }
@@ -70,7 +70,7 @@
     margin: 0 0 10px;
     font-size: 24px;
     font-weight: 700;
-    color: #19695C;
+    color: #173A8C;
   }
   p {
     margin: 0 0 18px;
@@ -82,7 +82,7 @@
 
 .offerBtn {
   display: inline-block;
-  background: #19695C;
+  background: var(--brand-gradient-btn);
   color: #fff;
   font-weight: 600;
   font-size: 15px;
@@ -90,7 +90,7 @@
   border-radius: 5px;
   text-decoration: none;
   transition: background 0.3s;
-  &:hover { background: #09362F; }
+  &:hover { background: #0B1F4D; }
 }
 
 .featureGrid {
@@ -108,7 +108,7 @@
   border-radius: 10px;
   padding: 22px 18px;
   text-align: center;
-  box-shadow: 0 3px 0 0 #00301E;
+  box-shadow: 0 3px 0 0 #071536;
   transition: transform 0.3s;
   &:hover { transform: translateY(-4px); }
 
@@ -116,7 +116,7 @@
     margin: 12px 0 8px;
     font-size: 17px;
     font-weight: 600;
-    color: #021814;
+    color: #0A1838;
   }
   p {
     margin: 0;
@@ -134,27 +134,27 @@
   width: 56px;
   height: 56px;
   border-radius: 50%;
-  background: #19695C;
-  color: #FFE145;
+  background: var(--brand-gradient-btn);
+  color: #fff;
   svg { font-size: 28px; }
 }
 
 // ---- Animations & hover ----
 .block h2 { transition: color 0.3s; }
-.block:hover h2 { color: #19695C; }
+.block:hover h2 { color: #173A8C; }
 .offer {
   transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s;
-  &:hover { transform: translateY(-4px); border-color: #19695C; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); }
+  &:hover { transform: translateY(-4px); border-color: #173A8C; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); }
 }
 .offerImg { transition: transform 0.5s; }
 .offer:hover .offerImg { transform: scale(1.04) rotate(-1deg); }
 .offerBtn { transition: background 0.3s, transform 0.2s, box-shadow 0.3s; &:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18); } }
 .feature {
   transition: transform 0.35s, background 0.35s, box-shadow 0.35s;
-  &:hover { background: #19695C; box-shadow: 0 8px 0 0 #FFC107; }
-  &:hover h3 { color: #FFE145; }
-  &:hover p { color: #F8F8F8; }
-  &:hover .featureIcon { background: #FFE145; color: #09362F; transform: rotateY(180deg); }
+  &:hover { background: #173A8C; box-shadow: 0 8px 0 0 #6C8FE0; }
+  &:hover h3 { color: #fff; }
+  &:hover p { color: #fff; }
+  &:hover .featureIcon { background: #E3ECFF; color: #0B1F4D; transform: rotateY(180deg); }
   h3, p { transition: color 0.35s; }
 }
 .featureIcon { transition: transform 0.5s, background 0.35s, color 0.35s; }

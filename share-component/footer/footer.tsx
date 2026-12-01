@@ -34,7 +34,7 @@ const socials = [
   { href: "https://www.instagram.com/all_exam_help/", icon: <Instagram sx={{ fontSize: 16 }} />, label: "Instagram" },
 ];
 
-const linkCls = "flex items-center gap-1 text-[#E0E0E0] hover:text-[#FFE145] transition-colors text-[13px]";
+const linkCls = "flex items-center gap-1 text-white hover:text-[#9DB8F2] transition-colors text-[13px]";
 const titleCls = "text-white text-[17px] font-semibold mb-5";
 
 const Footer = () => {
@@ -42,18 +42,18 @@ const Footer = () => {
 
   return (
     <footer className="text-white">
-      <div className="bg-[#111111] py-14">
+      <div className="bg-[image:var(--brand-gradient)] py-14">
         <div className="mx-auto px-6 lg:px-8 max-w-6xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1.2fr] gap-10">
           <div>
             <Link href="/" prefetch={false} className="inline-block mb-4" aria-label="Online Course Helper - Home">
               <Logo theme="light" />
             </Link>
-            <p className="text-[#E0E0E0] text-[13px] leading-relaxed mb-5">
+            <p className="text-white text-[13px] leading-relaxed mb-5">
               Online Course Helper supports the learning process that online education should offer. Services are to be used for study help and tutoring purposes only.
             </p>
             <div className="flex gap-2.5">
               {socials.map((s) => (
-                <Link key={s.label} href={s.href} aria-label={s.label} className="w-8 h-8 flex items-center justify-center rounded-full border border-white text-white hover:bg-[#FFE145] hover:border-[#FFE145] hover:text-[#09362F] transition-colors">
+                <Link key={s.label} href={s.href} aria-label={s.label} className="w-8 h-8 flex items-center justify-center rounded-full border border-white text-white hover:bg-[#E3ECFF] hover:border-[#E3ECFF] hover:text-[#0B1F4D] transition-colors">
                   {s.icon}
                 </Link>
               ))}
@@ -91,8 +91,8 @@ const Footer = () => {
                 return (
                   <li key={c.text}>
                     {c.href
-                      ? <a href={c.href} className="flex items-center gap-3 text-[13px] text-[#E0E0E0] hover:text-[#FFE145] transition-colors">{inner}</a>
-                      : <div className="flex items-center gap-3 text-[13px] text-[#E0E0E0]">{inner}</div>}
+                      ? <a href={c.href} className="flex items-center gap-3 text-[13px] text-white hover:text-[#9DB8F2] transition-colors">{inner}</a>
+                      : <div className="flex items-center gap-3 text-[13px] text-white">{inner}</div>}
                   </li>
                 );
               })}
@@ -101,8 +101,8 @@ const Footer = () => {
         </div>
       </div>
 
-      <div className="bg-[#232323] py-5">
-        <p className="text-center text-[#E0E0E0] text-[13px] px-6">
+      <div className="bg-[#071536] py-5">
+        <p className="text-center text-white text-[13px] px-6">
           Copyright © {currentYear} Online Course Helper | All Rights Reserved.
         </p>
       </div>

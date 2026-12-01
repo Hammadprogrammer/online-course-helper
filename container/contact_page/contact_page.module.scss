@@ -1,5 +1,5 @@
 .hero {
-  background: #EAF8F2;
+  background: var(--brand-gradient-soft);
   padding: 60px 20px 0;
   overflow: hidden;
 }
@@ -29,7 +29,7 @@
   width: 92%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: #FCE98E;
+  background: #E3ECFF;
 }
 
 .heroImage {
@@ -46,11 +46,11 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  background: #FFE145;
-  border: 1px solid #09362F;
+  background: #E3ECFF;
+  border: 1px solid #0B1F4D;
   border-radius: 8px;
   padding: 8px 12px;
-  box-shadow: 0 3px 0 0 #00301E;
+  box-shadow: 0 3px 0 0 #071536;
   text-align: left;
 
   span {
@@ -60,12 +60,12 @@
     width: 34px;
     height: 34px;
     border-radius: 50%;
-    background: #19695C;
-    color: #FFE145;
+    background: var(--brand-gradient-btn);
+    color: #fff;
     svg { font-size: 20px; }
   }
 
-  strong { display: block; font-size: 16px; color: #021814; line-height: 1.1; }
+  strong { display: block; font-size: 16px; color: #0A1838; line-height: 1.1; }
   small { font-size: 11px; color: #292929; }
 }
 
@@ -79,7 +79,7 @@
     display: inline-block;
     width: 60px;
     height: 3px;
-    background: #021814;
+    background: #0A1838;
     margin-bottom: 14px;
   }
 
@@ -87,7 +87,7 @@
     margin: 0 0 16px;
     font-size: 44px;
     font-weight: 700;
-    color: #021814;
+    color: #0A1838;
     @media (max-width: 768px) { font-size: 32px; }
   }
 
@@ -117,7 +117,7 @@
     margin: 0 0 8px;
     font-size: 28px;
     font-weight: 600;
-    color: #021814;
+    color: #0A1838;
   }
 }
 
@@ -139,7 +139,7 @@
   margin: 0 0 18px;
   font-size: 18px;
   font-weight: 600;
-  color: #021814;
+  color: #0A1838;
 }
 
 .infoList {
@@ -151,9 +151,9 @@
   gap: 18px;
 
   li { display: flex; align-items: flex-start; gap: 14px; }
-  strong { display: block; font-size: 14px; color: #021814; }
+  strong { display: block; font-size: 14px; color: #0A1838; }
   a, span { font-size: 14px; color: #292929; text-decoration: none; }
-  a:hover { color: #19695C; }
+  a:hover { color: #173A8C; }
 }
 
 .infoIcon {
@@ -164,9 +164,9 @@
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: #EAF8F2;
-  border: 1px solid #19695C;
-  color: #19695C !important;
+  background: #EEF3FC;
+  border: 1px solid #173A8C;
+  color: #173A8C !important;
   svg { font-size: 18px; }
 }
 
@@ -184,7 +184,7 @@
     gap: 8px;
     font-size: 14px;
     color: #292929;
-    svg { color: #19695C; font-size: 18px; margin-top: 1px; }
+    svg { color: #173A8C; font-size: 18px; margin-top: 1px; }
   }
 }
 
@@ -196,7 +196,7 @@
     margin: 12px 0 22px;
     font-size: 22px;
     font-weight: 600;
-    color: #021814;
+    color: #0A1838;
   }
 }
 
@@ -207,9 +207,9 @@
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: #FFE145;
-  border: 2px solid #19695C;
-  color: #19695C;
+  background: #E3ECFF;
+  border: 2px solid #173A8C;
+  color: #173A8C;
 }
 
 .disclaimerBox {
@@ -229,7 +229,7 @@
   gap: 6px;
   font-size: 13px;
   color: #524D4D;
-  svg { font-size: 16px; color: #19695C; }
+  svg { font-size: 16px; color: #173A8C; }
 }
 
 // ---- Animations & hover ----
@@ -237,15 +237,15 @@
 .heroImageWrap { animation: fadeUp 0.7s ease both; }
 .circle { animation: pulseCircle 6s ease-in-out infinite; }
 @keyframes pulseCircle { 0%, 100% { transform: translateX(-50%) scale(1); } 50% { transform: translateX(-50%) scale(1.04); } }
-.badge { animation: floatY 4s ease-in-out infinite; transition: box-shadow 0.3s; &:hover { box-shadow: 0 6px 0 0 #00301E; } }
+.badge { animation: floatY 4s ease-in-out infinite; transition: box-shadow 0.3s; &:hover { box-shadow: 0 6px 0 0 #071536; } }
 .badgeBottom { animation-delay: 1.5s; }
 .formCard { transition: box-shadow 0.35s, transform 0.35s; &:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.12); } }
 .infoList li { transition: transform 0.3s; &:hover { transform: translateX(6px); } }
 .infoIcon { transition: background 0.3s, color 0.3s, transform 0.3s; }
-.infoList li:hover .infoIcon { background: #19695C !important; color: #FFE145 !important; transform: rotate(-10deg); }
-.checkList li { transition: transform 0.3s, color 0.3s; &:hover { transform: translateX(5px); color: #19695C; } }
+.infoList li:hover .infoIcon { background: #173A8C !important; color: #fff !important; transform: rotate(-10deg); }
+.checkList li { transition: transform 0.3s, color 0.3s; &:hover { transform: translateX(5px); color: #173A8C; } }
 .disclaimerIcon { animation: floatY 3.5s ease-in-out infinite; }
-.disclaimerBox { transition: border-color 0.3s, box-shadow 0.3s; &:hover { border-color: #19695C; box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06); } }
+.disclaimerBox { transition: border-color 0.3s, box-shadow 0.3s; &:hover { border-color: #173A8C; box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06); } }
 
 @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
 @keyframes floatY { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }

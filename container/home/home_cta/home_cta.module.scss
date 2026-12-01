@@ -7,7 +7,7 @@
     content: '';
     position: absolute;
     inset: 0;
-    background: #19695C;
+    background: var(--brand-gradient);
     opacity: 0.93;
   }
 }
@@ -26,9 +26,9 @@
   justify-content: center;
   width: 70px;
   height: 70px;
-  border: 2px solid #FFE145;
+  border: 2px solid #fff;
   border-radius: 50%;
-  color: #FFE145;
+  color: #fff;
   margin-bottom: 18px;
   svg { font-size: 36px; }
 }
@@ -37,7 +37,7 @@
   margin: 0 0 14px;
   font-size: 34px;
   font-weight: 600;
-  color: #FFE145;
+  color: #fff;
   @media (max-width: 768px) { font-size: 26px; }
 }
 
@@ -70,17 +70,17 @@
 }
 
 .primary {
-  background: #FFE145;
-  color: #09362F;
-  border: 2px solid #FFE145;
-  &:hover { background: #FFD60A; border-color: #FFD60A; }
+  background: #fff;
+  color: #0B1F4D;
+  border: 2px solid #fff;
+  &:hover { background: #E3ECFF; border-color: #E3ECFF; }
 }
 
 .secondary {
   background: transparent;
   color: #fff;
   border: 2px solid #fff;
-  &:hover { background: #fff; color: #09362F; }
+  &:hover { background: #fff; color: #0B1F4D; }
 }
 
 // ---- Animations & hover ----

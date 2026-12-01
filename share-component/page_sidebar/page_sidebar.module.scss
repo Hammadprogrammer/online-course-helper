@@ -17,8 +17,8 @@
 
 .sideTitle {
   margin: 0;
-  background: #19695C;
-  color: #FFE145;
+  background: var(--brand-gradient-btn);
+  color: #fff;
   font-size: 20px;
   font-weight: 600;
   padding: 12px 20px;
@@ -39,8 +39,8 @@
   font-size: 15px;
   text-decoration: none;
   transition: color 0.3s;
-  svg { color: #19695C; }
-  &:hover { color: #19695C; }
+  svg { color: #173A8C; }
+  &:hover { color: #173A8C; }
 }
 
 .linkList {
@@ -59,9 +59,9 @@
     font-size: 14px;
     text-decoration: none;
     transition: color 0.3s, padding 0.3s;
-    svg { color: #FFC107; font-size: 20px; }
-    &:hover, &.active { color: #19695C; padding-left: 26px; }
-    &.active { font-weight: 600; background: #EEF6F4; }
+    svg { color: #173A8C; font-size: 20px; }
+    &:hover, &.active { color: #173A8C; padding-left: 26px; }
+    &.active { font-weight: 600; background: #EEF3FC; }
   }
 }
 
@@ -75,7 +75,7 @@
   bottom: 0;
   height: 3px;
   width: 0;
-  background: #FFE145;
+  background: #E3ECFF;
   transition: width 0.4s;
 }
 .sideBox:hover .sideTitle::after { width: 100%; }

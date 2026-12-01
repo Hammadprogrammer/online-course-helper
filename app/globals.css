@@ -3,13 +3,16 @@
 :root {
   --background: #ffffff;
   --foreground: #292929;
-  --brand-green: #19695C;
-  --brand-green-dark: #09362F;
-  --brand-green-deep: #013129;
-  --brand-heading: #021814;
-  --brand-yellow: #FFE145;
-  --brand-yellow-hover: #FFD60A;
-  --brand-amber: #FFC107;
+  --brand-primary: #173A8C;
+  --brand-primary-dark: #0B1F4D;
+  --brand-primary-deep: #071536;
+  --brand-heading: #0A1838;
+  --brand-accent: #E3ECFF;
+  --brand-accent-hover: #C9D8F8;
+  --brand-accent-strong: #6C8FE0;
+  --brand-gradient: linear-gradient(135deg, #071536 0%, #0B1F4D 35%, #173A8C 75%, #2553B8 100%);
+  --brand-gradient-btn: linear-gradient(135deg, #0B1F4D 0%, #173A8C 50%, #2553B8 100%);
+  --brand-gradient-soft: linear-gradient(180deg, #FFFFFF 0%, #EEF3FC 100%);
   --brand-light: #F8F8F8;
   --brand-text: #292929;
 }
@@ -17,11 +20,11 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --color-brand-green: var(--brand-green);
-  --color-brand-green-dark: var(--brand-green-dark);
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-dark: var(--brand-primary-dark);
   --color-brand-heading: var(--brand-heading);
-  --color-brand-yellow: var(--brand-yellow);
-  --color-brand-amber: var(--brand-amber);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-strong: var(--brand-accent-strong);
   --font-sans: var(--font-poppins);
   --font-mono: var(--font-geist-mono);
 }
@@ -38,7 +41,7 @@ h1, h2, h3, h4, h5, h6 {
 
 html { scroll-behavior: smooth; }
 
-::selection { background: var(--brand-yellow); color: var(--brand-green-dark); }
+::selection { background: var(--brand-accent); color: var(--brand-primary-dark); }
 
 /* Scroll reveal (applied by ScrollReveal component) */
 [data-reveal] {

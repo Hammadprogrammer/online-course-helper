@@ -93,14 +93,14 @@ const Navbar = () => {
             </div>
 
             <div className="hidden lg:flex items-center">
-              <Link href="/contact/" prefetch={false} className="flex items-center border-2 border-[#FFE145] bg-[#FFE145] text-[#09362F] px-7 py-2.5 rounded-[2px] font-semibold text-[15px] shadow-[3px_-3px_0_0_#09362F] hover:bg-[#FFD60A] hover:border-[#FFD60A] transition-colors">
+              <Link href="/contact/" prefetch={false} className="flex items-center border-2 border-[#173A8C] bg-[image:var(--brand-gradient-btn)] text-white px-7 py-2.5 rounded-[2px] font-semibold text-[15px] shadow-[3px_-3px_0_0_#0B1F4D] hover:brightness-125 transition">
                 Order Now
               </Link>
             </div>
 
             {/* Mobile menu button */}
             <div className="lg:hidden flex items-center">
-              <button onClick={handleDrawerToggle} className="bg-[#087244] text-white p-1.5 rounded-[5px]" aria-label="Open menu">
+              <button onClick={handleDrawerToggle} className="bg-[image:var(--brand-gradient-btn)] text-white p-1.5 rounded-[5px]" aria-label="Open menu">
                 <MenuIcon fontSize="medium" />
               </button>
             </div>
@@ -164,7 +164,7 @@ const Navbar = () => {
             </ul>
 
             <div className="p-5 mt-2">
-              <Link href="/contact/" prefetch={false} onClick={handleDrawerToggle} className="flex items-center justify-center bg-[#FFE145] text-[#09362F] px-4 py-3 rounded-[5px] font-semibold w-full">
+              <Link href="/contact/" prefetch={false} onClick={handleDrawerToggle} className="flex items-center justify-center bg-[image:var(--brand-gradient-btn)] text-white px-4 py-3 rounded-[5px] font-semibold w-full">
                 Order Now
               </Link>
             </div>

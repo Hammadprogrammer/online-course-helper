@@ -1,7 +1,7 @@
 .hero {
   position: relative;
   overflow: hidden;
-  background: #19695C;
+  background: var(--brand-gradient);
   padding: 60px 20px;
 
   &::before {
@@ -32,7 +32,7 @@
     margin: 0 0 16px;
     font-size: 38px;
     font-weight: 700;
-    span { color: #FFE145; }
+    span { color: #fff; }
     @media (max-width: 768px) { font-size: 28px; }
   }
 
@@ -46,15 +46,15 @@
 
 .yellowBtn {
   display: inline-block;
-  background: #FFE145;
-  color: #09362F;
+  background: #fff;
+  color: #0B1F4D;
   font-weight: 600;
   font-size: 15px;
   padding: 11px 30px;
   border-radius: 3px;
   text-decoration: none;
   transition: background 0.3s;
-  &:hover { background: #FFD60A; }
+  &:hover { background: #E3ECFF; }
 }
 
 .orderCard {
@@ -63,7 +63,7 @@
   padding: 24px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
 
-  h2 { margin: 0; text-align: center; font-size: 24px; font-weight: 600; color: #021814; }
+  h2 { margin: 0; text-align: center; font-size: 24px; font-weight: 600; color: #0A1838; }
   p { margin: 2px 0 16px; text-align: center; font-size: 14px; color: #292929; }
 }
 
@@ -91,7 +91,7 @@
 }
 
 .whoText {
-  h2 { margin: 0 0 16px; font-size: 30px; font-weight: 600; color: #021814; }
+  h2 { margin: 0 0 16px; font-size: 30px; font-weight: 600; color: #0A1838; }
   p { margin: 0 0 12px; font-size: 14px; line-height: 1.8; color: #292929; text-align: justify; }
 }
 
@@ -102,7 +102,7 @@
   margin-top: 22px;
 
   div { display: flex; flex-direction: column; }
-  strong { font-size: 30px; font-weight: 700; color: #021814; line-height: 1.1; }
+  strong { font-size: 30px; font-weight: 700; color: #0A1838; line-height: 1.1; }
   span { font-size: 13px; color: #524D4D; }
 }
 
@@ -114,7 +114,7 @@
 .what {
   max-width: 1000px;
   margin: 0 auto;
-  background: #19695C;
+  background: var(--brand-gradient-btn);
   border-radius: 6px;
   padding: 44px 40px;
   color: #fff;
@@ -129,7 +129,7 @@
   text-align: center;
   font-size: 14px;
   line-height: 1.7;
-  color: #E0E0E0;
+  color: #fff;
 }
 
 .whatOutro { margin: 26px auto 0; }
@@ -145,12 +145,12 @@
   align-items: flex-start;
   gap: 16px;
   background: #fff;
-  border: 2px solid #FFE145;
+  border: 2px solid #E3ECFF;
   border-left-width: 6px;
   border-radius: 6px;
   padding: 18px 20px;
 
-  h3 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: #021814; }
+  h3 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: #0A1838; }
   p { margin: 0; font-size: 14px; line-height: 1.7; color: #292929; }
 }
 
@@ -162,8 +162,8 @@
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  background: #19695C;
-  color: #FFE145;
+  background: var(--brand-gradient-btn);
+  color: #fff;
   svg { font-size: 22px; }
 }
 
@@ -173,7 +173,7 @@
   padding: 0 20px 80px;
   text-align: center;
 
-  h2 { margin: 0 0 14px; font-size: 30px; font-weight: 600; color: #021814; }
+  h2 { margin: 0 0 14px; font-size: 30px; font-weight: 600; color: #0A1838; }
   > p { margin: 0 auto 30px; max-width: 850px; font-size: 14px; line-height: 1.8; color: #292929; }
 }
 
@@ -192,13 +192,13 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    svg { color: #19695C; font-size: 18px; }
-    a { font-size: 14px; color: #292929; text-decoration: none; &:hover { color: #19695C; } }
+    svg { color: #173A8C; font-size: 18px; }
+    a { font-size: 14px; color: #292929; text-decoration: none; &:hover { color: #173A8C; } }
   }
 }
 
 .why {
-  background: #19695C;
+  background: var(--brand-gradient-btn);
   padding: 70px 20px;
   color: #fff;
 }
@@ -214,7 +214,7 @@
 .whySub, .whyOutro {
   margin: 0 auto 34px;
   font-size: 14px;
-  color: #E0E0E0;
+  color: #fff;
 }
 
 .whyOutro { margin: 34px auto 0; max-width: 800px; line-height: 1.7; }
@@ -235,14 +235,14 @@
   background: #fff;
   border-radius: 6px;
   padding: 20px;
-  box-shadow: 0 4px 0 0 #00301E;
+  box-shadow: 0 4px 0 0 #071536;
   transition: transform 0.3s;
   &:hover { transform: translateY(-4px); }
 
-  h3 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: #021814; }
+  h3 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: #0A1838; }
   p { margin: 0; font-size: 13px; line-height: 1.7; color: #292929; }
 
-  &.highlight { background: #FFE145; }
+  &.highlight { background: #E3ECFF; }
 }
 
 .start {
@@ -259,7 +259,7 @@
   gap: 40px;
   @media (max-width: 768px) { grid-template-columns: 1fr; }
 
-  h2 { margin: 0 0 10px; font-size: 30px; font-weight: 600; color: #021814; }
+  h2 { margin: 0 0 10px; font-size: 30px; font-weight: 600; color: #0A1838; }
   p { margin: 0; font-size: 14px; line-height: 1.8; color: #292929; }
 }
 
@@ -270,21 +270,21 @@
 .whoImage { overflow: hidden; border-radius: 10px; }
 .whoImage img { transition: transform 0.6s; }
 .whoImage:hover img { transform: scale(1.05); }
-.stats div { transition: transform 0.3s; &:hover { transform: translateY(-4px); } &:hover strong { color: #19695C; } }
+.stats div { transition: transform 0.3s; &:hover { transform: translateY(-4px); } &:hover strong { color: #173A8C; } }
 .stats strong { transition: color 0.3s; }
 .whatCard {
   transition: transform 0.35s, box-shadow 0.35s, background 0.35s;
-  &:hover { transform: translateX(8px); background: #FFFBE5; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); }
-  &:hover .whatIcon { background: #FFE145; color: #09362F; transform: rotate(-10deg); }
+  &:hover { transform: translateX(8px); background: #F4F7FD; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); }
+  &:hover .whatIcon { background: #E3ECFF; color: #0B1F4D; transform: rotate(-10deg); }
 }
 .whatIcon, .whyIcon { transition: transform 0.35s, background 0.35s, color 0.35s; }
 .subjectGrid li { transition: transform 0.3s; &:hover { transform: translateX(5px); } }
 .subjectGrid li svg { transition: transform 0.3s, color 0.3s; }
-.subjectGrid li:hover svg { transform: scale(1.2); color: #FFC107; }
+.subjectGrid li:hover svg { transform: scale(1.2); color: #2553B8; }
 .whyCard {
   transition: transform 0.35s, box-shadow 0.35s, background 0.35s;
-  &:hover { background: #FFE145; box-shadow: 0 8px 0 0 #00301E; }
-  &:hover .whyIcon { background: #09362F; transform: rotate(-10deg) scale(1.08); }
+  &:hover { background: #E3ECFF; box-shadow: 0 8px 0 0 #071536; }
+  &:hover .whyIcon { background: #0B1F4D; transform: rotate(-10deg) scale(1.08); }
   &.highlight:hover { background: #fff; }
 }
 
