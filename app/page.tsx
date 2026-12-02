@@ -1,7 +1,6 @@
 import React from 'react'
 import type { Metadata } from 'next'
 import HomeHero from '@/container/home/home_hero/home_hero'
-import HomeWhyChoose from '@/container/home/home_why_choose/home_why_choose'
 import HomeContent from '@/container/home/home_content/home_content'
 import HomeTestimonials from '@/container/home/home_testimonials/home_testimonials'
 import HomeFaq from '@/container/home/home_faq/home_faq'
@@ -21,7 +20,6 @@ const page = () => {
   return (
     <>
       <HomeHero />
-      <HomeWhyChoose />
       <HomeContent />
       <HomeTestimonials />
       <HomeFaq />
