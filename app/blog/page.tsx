@@ -4,8 +4,8 @@ import PageBanner from '@/share-component/page_banner/page_banner'
 import BlogList from '@/container/blog/blog_list'
 
 export const metadata: Metadata = {
-  title: 'Blog | Online Exam Tips and Guides | Online Course Helper',
-  description: 'Read the latest guides and tips on online exams, proctored tests, nursing entrance exams, and certification preparation from the Online Course Helper team.',
+  title: 'Blog | Online Exam Tips and Guides | Class Taker Service',
+  description: 'Read the latest guides and tips on online exams, proctored tests, nursing entrance exams, and certification preparation from the Class Taker Service team.',
   alternates: {
     canonical: '/blog/',
   },

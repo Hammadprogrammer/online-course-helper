@@ -18,8 +18,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://allexamhelp.com'),
-  title: "Online Course Helper",
-  description: "Get expert assistance for your online courses, classes, and exams with Online Course Helper.",
+  title: "Class Taker Service",
+  description: "Get expert assistance for your online courses, classes, and exams with Class Taker Service.",
   // Client ka Google Search Console verification code
   verification: {
     google: "NjsN1R8i6zRwFRZ1nji4enhGyduvbPwOAWKLT7UZ6xk",

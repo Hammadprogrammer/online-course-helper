@@ -4,8 +4,8 @@ import PageBanner from '@/share-component/page_banner/page_banner'
 import ReviewsGrid from '@/container/reviews/reviews_grid'
 
 export const metadata: Metadata = {
-  title: 'Reviews | What Students Say About Online Course Helper',
-  description: 'Read reviews from students who used Online Course Helper for online exam support. See why students trust our experts for secure, confidential, and reliable help.',
+  title: 'Reviews | What Students Say About Class Taker Service',
+  description: 'Read reviews from students who used Class Taker Service for online exam support. See why students trust our experts for secure, confidential, and reliable help.',
   alternates: {
     canonical: '/reviews/',
   },

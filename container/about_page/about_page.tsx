@@ -49,9 +49,9 @@ const AboutPage = () => (
     <section className={styles.hero}>
       <div className={styles.heroInner}>
         <div className={styles.heroText}>
-          <h1>About <span>Online Course Helper</span></h1>
+          <h1>About <span>Class Taker Service</span></h1>
           <p>
-            At Online Course Helper, we are an examination and test provider offering online exam and test support to all users. With years of experience and a team of expert exam helpers, we help students and professionals maintain confidence and realize their academic potential by taking their exams and tests on their behalf. With us, success is guaranteed.
+            At Class Taker Service, we are an examination and test provider offering online exam and test support to all users. With years of experience and a team of expert exam helpers, we help students and professionals maintain confidence and realize their academic potential by taking their exams and tests on their behalf. With us, success is guaranteed.
           </p>
           <Link href="/contact/" prefetch={false} className={styles.yellowBtn}>Get Started</Link>
         </div>
@@ -67,13 +67,13 @@ const AboutPage = () => (
     <section className={styles.who}>
       <div className={styles.whoInner}>
         <div className={styles.whoImage}>
-          <Image src="/about1.jpg" alt="Online Course Helper team supporting students" width={600} height={480} />
+          <Image src="/about1.jpg" alt="Class Taker Service team supporting students" width={600} height={480} />
         </div>
         <div className={styles.whoText}>
           <h2>Who We Are?</h2>
-          <p>At Online Course Helper, we are a reputable brand that aims to provide personalized and confidential exam help services to our clients. Our success is based on a simple, but powerful concept-minimizing obstacles to success for learners with discretion and trustworthiness. We believe in trust, confidentiality, and results, and thanks to these three key principles, our online exam help is the best service available on the internet.</p>
+          <p>At Class Taker Service, we are a reputable brand that aims to provide personalized and confidential exam help services to our clients. Our success is based on a simple, but powerful concept-minimizing obstacles to success for learners with discretion and trustworthiness. We believe in trust, confidentiality, and results, and thanks to these three key principles, our online exam help is the best service available on the internet.</p>
           <p>Our goal is plain and simple: to equip learners with the resources necessary to achieve their educational and career goals. Education is the driving force behind progress, yet exams can be daunting. That&apos;s why we work hard to take the stress out and put your success front and center with our discreet, results-driven services.</p>
-          <p>Online Course Helper is backed by a team of certified professionals, faculty, and exam attenders. We handpick each of our team members for their academic and technical competencies. Our squad is available 24 hours a day, so that no matter where you live, help is never far away.</p>
+          <p>Class Taker Service is backed by a team of certified professionals, faculty, and exam attenders. We handpick each of our team members for their academic and technical competencies. Our squad is available 24 hours a day, so that no matter where you live, help is never far away.</p>
           <div className={styles.stats}>
             {stats.map((s) => (
               <div key={s.label}><strong>{s.value}</strong><span>{s.label}</span></div>
@@ -86,7 +86,7 @@ const AboutPage = () => (
     <section className={styles.whatWrap}>
       <div className={styles.what}>
         <h2>What We Do</h2>
-        <p className={styles.whatIntro}>At Online Course Helper, we offer a variety of customized services, which include:</p>
+        <p className={styles.whatIntro}>At Class Taker Service, we offer a variety of customized services, which include:</p>
         <div className={styles.whatList}>
           {services.map((s) => (
             <div key={s.title} className={styles.whatCard}>
@@ -114,8 +114,8 @@ const AboutPage = () => (
 
     <section className={styles.why}>
       <div className={styles.whyInner}>
-        <h2>Why Choose Online Course Helper?</h2>
-        <p className={styles.whySub}>It&apos;s why both students and professionals rely on Online Course Helper</p>
+        <h2>Why Choose Class Taker Service?</h2>
+        <p className={styles.whySub}>It&apos;s why both students and professionals rely on Class Taker Service</p>
         <div className={styles.whyGrid}>
           {whyChoose.map((w, i) => (
             <div key={w.title} className={`${styles.whyCard} ${i === 1 ? styles.highlight : ''}`}>
@@ -135,7 +135,7 @@ const AboutPage = () => (
       <div className={styles.startInner}>
         <div>
           <h2>Get Started Today!</h2>
-          <p>Already successful with your online tests? Join hands with Online Course Helper now and lead a stress-free academic life. Get in touch now for trusted, confidential exam help!</p>
+          <p>Already successful with your online tests? Join hands with Class Taker Service now and lead a stress-free academic life. Get in touch now for trusted, confidential exam help!</p>
         </div>
         <LeadForm variant="stacked" tone="green" buttonText="Submit" />
       </div>

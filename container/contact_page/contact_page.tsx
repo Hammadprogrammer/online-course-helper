@@ -78,7 +78,7 @@ const ContactPage = () => (
             ))}
           </ul>
 
-          <h3 className={styles.infoTitle}>Why Choose Online Course Helper?</h3>
+          <h3 className={styles.infoTitle}>Why Choose Class Taker Service?</h3>
           <ul className={styles.checkList}>
             {whyChoose.map((w) => <li key={w}><CheckIcon /> {w}</li>)}
           </ul>
@@ -91,7 +91,7 @@ const ContactPage = () => (
       <h2>Service Disclaimer</h2>
       <div className={styles.disclaimerBox}>
         <p>
-          <strong>Online Course Helper</strong> supports the learning process that online education should offer. We are not here to share or support cheating of any kind. Services are to be used for study help and tutoring purposes only. Our users are the ones who are meant to obey the policy of their institution and use our resources in an ethical (and legal) manner.
+          <strong>Class Taker Service</strong> supports the learning process that online education should offer. We are not here to share or support cheating of any kind. Services are to be used for study help and tutoring purposes only. Our users are the ones who are meant to obey the policy of their institution and use our resources in an ethical (and legal) manner.
         </p>
       </div>
       <small className={styles.disclaimerNote}><InfoOutlinedIcon /> Educational support services only</small>

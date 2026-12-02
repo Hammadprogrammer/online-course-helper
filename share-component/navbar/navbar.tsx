@@ -46,7 +46,7 @@ const Navbar = () => {
           <div className="flex justify-between items-center h-[80px]">
             {/* Logo */}
             <div className="flex-shrink-0 flex items-center">
-              <Link href="/" prefetch={false} aria-label="Online Course Helper - Home">
+              <Link href="/" prefetch={false} aria-label="Class Taker Service - Home">
                 <Logo />
               </Link>
             </div>

@@ -52,7 +52,7 @@ export const certifications: CertificationData[] = [
       },
       {
         "heading": "Score High on the TEAS: Comprehensive & Customized ATI TEAS Test help",
-        "text": "From test prep to direct exam support, our take my ATI TEAS test assistance caters directly to you to take any part of your exam process out of the unknown. The entire process is very private, and your privacy is respected entirely. With Online Course Helper, you are not just purchasing a service—you are acquiring a professional partner who knows what it takes to survive in nursing school. We give you confidence, clarity, and peace of mind, so you can stop feeling frustrated and start taking action toward the career goals you want. Thanks to our ATI TEAS test help, you’re never too busy to find time to study!"
+        "text": "From test prep to direct exam support, our take my ATI TEAS test assistance caters directly to you to take any part of your exam process out of the unknown. The entire process is very private, and your privacy is respected entirely. With Class Taker Service, you are not just purchasing a service—you are acquiring a professional partner who knows what it takes to survive in nursing school. We give you confidence, clarity, and peace of mind, so you can stop feeling frustrated and start taking action toward the career goals you want. Thanks to our ATI TEAS test help, you’re never too busy to find time to study!"
       },
       {
         "heading": "Get the ATI TEAS Test Help You Need by Online ATI TEAS Test Support",
@@ -304,7 +304,7 @@ export const certifications: CertificationData[] = [
       },
       {
         "heading": "Reliable and Confidential GRE Test Services to Help You Succeed Stress-Free",
-        "text": "Preparing and taking the GRE is a huge stressor for most students. We aim to take that burden off your shoulders and provide you with an efficient, confidential way to succeed. We know well the stakes are high and also the intense pressure to do well, and we help you to do that with guidance. We will endeavor to make your time with us a pleasant, as well as a hassle-free experience at our Online Course Helper from beginning to end. You can safely request us to take my test because your academic future is safe in our hands. We assure all services we perform are in the strictest confidence and conducted in the most discreet professional manner, giving you the assurance that your personal information and test results are protected."
+        "text": "Preparing and taking the GRE is a huge stressor for most students. We aim to take that burden off your shoulders and provide you with an efficient, confidential way to succeed. We know well the stakes are high and also the intense pressure to do well, and we help you to do that with guidance. We will endeavor to make your time with us a pleasant, as well as a hassle-free experience at our Class Taker Service from beginning to end. You can safely request us to take my test because your academic future is safe in our hands. We assure all services we perform are in the strictest confidence and conducted in the most discreet professional manner, giving you the assurance that your personal information and test results are protected."
       },
       {
         "heading": "Achieve Top GRE Scores with the Support of Our Dedicated Online Test Takers",

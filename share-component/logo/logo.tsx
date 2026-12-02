@@ -7,13 +7,13 @@ interface LogoProps {
 }
 
 const Logo: React.FC<LogoProps> = ({ theme = 'dark', size = 'md' }) => (
-  <span className={`${styles.logo} ${styles[theme]} ${styles[size]}`} aria-label="Online Course Helper">
+  <span className={`${styles.logo} ${styles[theme]} ${styles[size]}`} aria-label="Class Taker Service">
     <span className={styles.mark} aria-hidden="true">
-      <span className={styles.a}>O</span><span className={styles.e}>C</span><span className={styles.h}>H</span>
+      <span className={styles.a}>C</span><span className={styles.e}>T</span><span className={styles.h}>S</span>
     </span>
     <span className={styles.text} aria-hidden="true">
-      <span className={styles.top}>Online <b>Course</b></span>
-      <span className={styles.bottom}>Helper</span>
+      <span className={styles.top}>Class <b>Taker</b></span>
+      <span className={styles.bottom}>Service</span>
     </span>
   </span>
 );

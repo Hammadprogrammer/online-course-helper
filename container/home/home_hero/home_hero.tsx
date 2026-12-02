@@ -21,7 +21,7 @@ interface HomeHeroProps {
 const HomeHero: React.FC<HomeHeroProps> = ({
   topText = "Study Less Score More",
   heading = "Do My Exam For Me Service To Boost Score",
-  subText = "Online Course Helper offers a smart way to learn with online support and guidance. We concentrate on helping you learn more, faster, and easier. No overthinking, just confidence. We're behind you all the way.",
+  subText = "Class Taker Service offers a smart way to learn with online support and guidance. We concentrate on helping you learn more, faster, and easier. No overthinking, just confidence. We're behind you all the way.",
   bullets = ["Smart Study Methods", "Expert Guidance", "Stress-Free Learning", "Proven Success"],
 }) => (
   <section className={styles.hero}>

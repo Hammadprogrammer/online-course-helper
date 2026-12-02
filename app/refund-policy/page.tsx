@@ -4,8 +4,8 @@ import Link from 'next/link'
 import PolicyLayout from '@/container/policies/policy_layout'
 
 export const metadata: Metadata = {
-  title: 'Refund Policy | Online Course Helper',
-  description: 'Read the Online Course Helper refund policy to understand refund eligibility, non-refundable situations, and how to request a refund for our exam help services.',
+  title: 'Refund Policy | Class Taker Service',
+  description: 'Read the Class Taker Service refund policy to understand refund eligibility, non-refundable situations, and how to request a refund for our exam help services.',
   alternates: {
     canonical: '/refund-policy/',
   },
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 const page = () => (
   <PolicyLayout title="Refund Policy">
-    <p>We will ensure that at Online Course Helper you succeed. We have created a refund policy that will give you the confidence and the peace of mind when using our services.</p>
+    <p>We will ensure that at Class Taker Service you succeed. We have created a refund policy that will give you the confidence and the peace of mind when using our services.</p>
 
     <h2>Our Guarantee</h2>
     <p>We are confident in the experience of our specialists and will ensure that you pass your exam. In case, due to any circumstances, we cannot pass you, you have the right to get all your money back.</p>

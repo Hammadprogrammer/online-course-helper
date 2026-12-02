@@ -4,8 +4,8 @@ import Link from 'next/link'
 import PolicyLayout from '@/container/policies/policy_layout'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Online Course Helper',
-  description: 'Read the Online Course Helper privacy policy to learn how we collect, use, and protect your personal information when you use our online exam help services.',
+  title: 'Privacy Policy | Class Taker Service',
+  description: 'Read the Class Taker Service privacy policy to learn how we collect, use, and protect your personal information when you use our online exam help services.',
   alternates: {
     canonical: '/privacy-policy/',
   },
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 const page = () => (
   <PolicyLayout title="Privacy Policy">
-    <p>We take your privacy and personal information seriously in Online Course Helper. The privacy policy is our statement of how we gather, use, and protect your information when you utilize our services. Through Online Course Helper, you agree to the practices as outlined in this policy.</p>
+    <p>We take your privacy and personal information seriously in Class Taker Service. The privacy policy is our statement of how we gather, use, and protect your information when you utilize our services. Through Class Taker Service, you agree to the practices as outlined in this policy.</p>
 
     <h2>1. Information We Collect</h2>
     <p>In order to offer our confidential online examination services, we gather the following forms of information:</p>

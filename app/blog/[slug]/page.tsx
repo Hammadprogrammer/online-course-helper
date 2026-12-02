@@ -12,7 +12,7 @@ type Props = { params: Promise<{ slug: string }> }
 export const generateMetadata = async ({ params }: Props): Promise<Metadata> => {
   const post = getPost((await params).slug)
   return {
-    title: `${post.title} | Online Course Helper`,
+    title: `${post.title} | Class Taker Service`,
     description: post.metaDescription,
     alternates: { canonical: `/blog/${post.slug}/` },
   }

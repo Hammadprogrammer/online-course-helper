@@ -227,7 +227,7 @@ export const subjects: CertificationData[] = [
       },
       {
         "heading": "Take My Online Proctored Exam – Proctored & Secure Solutions",
-        "text": "Our affordable & reliable service is a perfect fit! We're truly your best option for all proctored exams. Our professional team has a broad knowledge of many topics, so you can expect to get reliable, accurate, and top-notch work. We appreciate how stressful and financially demanding this time can be in school, that’s why we have made our site as easy and affordable as possible without sacrificing our high quality for security. Online Course Helper you with everything to do with academic life can be done responsibly, discreetly, and, most importantly, without any inconvenience, with us!"
+        "text": "Our affordable & reliable service is a perfect fit! We're truly your best option for all proctored exams. Our professional team has a broad knowledge of many topics, so you can expect to get reliable, accurate, and top-notch work. We appreciate how stressful and financially demanding this time can be in school, that’s why we have made our site as easy and affordable as possible without sacrificing our high quality for security. Class Taker Service you with everything to do with academic life can be done responsibly, discreetly, and, most importantly, without any inconvenience, with us!"
       }
     ],
     "faqs": [
@@ -254,7 +254,7 @@ export const subjects: CertificationData[] = [
     "navName": "Take My Chemistry Exam For Me",
     "examName": "Chemistry",
     "metaTitle": "Chemistry Exam, Reliable and Trusted Chemistry Exam Help",
-    "metaDescription": "Online Course Helper Offers Various Subject Help for Online Exams. Our Chemistry Exam Experts are Very Prominent to Provide Best Services in Town. Grab Your Discount and Hire Best Chemistry Expert.",
+    "metaDescription": "Class Taker Service Offers Various Subject Help for Online Exams. Our Chemistry Exam Experts are Very Prominent to Provide Best Services in Town. Grab Your Discount and Hire Best Chemistry Expert.",
     "hero": {
       "topText": "Chemistry Exam Help",
       "heading": "Excellent Chemistry Exam Helpers For Hire",

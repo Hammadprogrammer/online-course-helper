@@ -45,11 +45,11 @@ const Footer = () => {
       <div className="bg-[image:var(--brand-gradient)] py-14">
         <div className="mx-auto px-6 lg:px-8 max-w-6xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1.2fr] gap-10">
           <div>
-            <Link href="/" prefetch={false} className="inline-block mb-4" aria-label="Online Course Helper - Home">
+            <Link href="/" prefetch={false} className="inline-block mb-4" aria-label="Class Taker Service - Home">
               <Logo theme="light" />
             </Link>
             <p className="text-white text-[13px] leading-relaxed mb-5">
-              Online Course Helper supports the learning process that online education should offer. Services are to be used for study help and tutoring purposes only.
+              Class Taker Service supports the learning process that online education should offer. Services are to be used for study help and tutoring purposes only.
             </p>
             <div className="flex gap-2.5">
               {socials.map((s) => (
@@ -103,7 +103,7 @@ const Footer = () => {
 
       <div className="bg-[#071536] py-5">
         <p className="text-center text-white text-[13px] px-6">
-          Copyright © {currentYear} Online Course Helper | All Rights Reserved.
+          Copyright © {currentYear} Class Taker Service | All Rights Reserved.
         </p>
       </div>
     </footer>
