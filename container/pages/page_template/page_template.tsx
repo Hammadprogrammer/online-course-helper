@@ -38,7 +38,12 @@ const renderBlock = (b: ContentBlock, i: number) => {
   }
 };
 
-const PageTemplate = ({ data }: { data: PageData }) => {
+interface PageTemplateProps {
+  data: PageData;
+  hero?: { topText?: string; bullets?: string[] };
+}
+
+const PageTemplate = ({ data, hero }: PageTemplateProps) => {
   const testimonials = data.blocks.find((b) => b.type === 'testimonials');
   const faqs = data.blocks.find((b) => b.type === 'faqs');
   const faqIndex = data.blocks.indexOf(faqs ?? data.blocks[data.blocks.length - 1]);
@@ -47,14 +52,14 @@ const PageTemplate = ({ data }: { data: PageData }) => {
 
   return (
     <>
-      <HomeHero topText="" heading={data.hero.heading} subText={data.hero.subText} bullets={[]} />
+      <HomeHero topText={hero?.topText ?? ''} heading={data.hero.heading} subText={data.hero.subText} bullets={hero?.bullets ?? []} />
 
       <section className={styles.section}>
         <div className={styles.container}>
           <div className={styles.main}>
             {body.map(renderBlock)}
           </div>
-          <PageSidebar activeUrl={`/${data.slug}/`} />
+          <PageSidebar activeUrl={data.category === 'home' ? '/' : `/${data.slug}/`} />
         </div>
       </section>
 

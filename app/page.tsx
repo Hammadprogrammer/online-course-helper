@@ -1,31 +1,23 @@
 import React from 'react'
 import type { Metadata } from 'next'
-import HomeHero from '@/container/home/home_hero/home_hero'
-import HomeContent from '@/container/home/home_content/home_content'
-import HomeTestimonials from '@/container/home/home_testimonials/home_testimonials'
-import HomeFaq from '@/container/home/home_faq/home_faq'
-import HomeCta from '@/container/home/home_cta/home_cta'
+import PageTemplate from '@/container/pages/page_template/page_template'
+import { getPage } from '@/container/pages/pages_data'
+
+const data = getPage('home')
 
 export const metadata: Metadata = {
-  title: "Pay Someone to Take My Class for Me With Complete Privacy",
-  description: "Struggling with your Sophia class? Get expert guidance from experienced tutors at Class Taker Service to understand course topics and improve your grades with ease",
+  title: data.metaTitle,
+  description: data.metaDescription,
   alternates: {
     canonical: "/",
   },
 }
 
-
-
-const page = () => {
-  return (
-    <>
-      <HomeHero />
-      <HomeContent />
-      <HomeTestimonials />
-      <HomeFaq />
-      <HomeCta />
-    </>
-  )
-}
+const page = () => (
+  <PageTemplate
+    data={data}
+    hero={{ topText: "Study Less Score More", bullets: ["Smart Study Methods", "Expert Guidance", "Stress-Free Learning", "Proven Success"] }}
+  />
+)
 
 export default page
