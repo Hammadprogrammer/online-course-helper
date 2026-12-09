@@ -7,8 +7,8 @@ import HomeFaq from '@/container/home/home_faq/home_faq'
 import HomeCta from '@/container/home/home_cta/home_cta'
 
 export const metadata: Metadata = {
-  title: "Class Taker Service: Take My Exam for Me, Pay Someone to Take My Exam",
-  description: "Looking to hire a professional to take my exam for me? We have got you covered. Pay someone to take my exam to ace your online grades hassle-free. Get 50% Discount Today.",
+  title: "Pay Someone to Take My Class for Me With Complete Privacy",
+  description: "Struggling with your Sophia class? Get expert guidance from experienced tutors at Class Taker Service to understand course topics and improve your grades with ease",
   alternates: {
     canonical: "/",
   },

@@ -11,7 +11,19 @@ import styles from './home_testimonials.module.scss';
 
 
 
-const HomeTestimonials = () => {
+interface TestimonialItem { text: string; name: string; location?: string; image?: string }
+
+interface HomeTestimonialsProps {
+  title?: string;
+  sub?: string;
+  items?: TestimonialItem[];
+}
+
+const HomeTestimonials: React.FC<HomeTestimonialsProps> = ({
+  title = "Hear from Our Happy Clients",
+  sub = "Awesome quality and service! The exam help was accurate, private, and helped my self-confidence. Would recommend to anyone wanting great results.",
+  items = reviews,
+}) => {
   const [index, setIndex] = useState(0);
   const [perView, setPerView] = useState(3);
 
@@ -22,7 +34,7 @@ const HomeTestimonials = () => {
     return () => window.removeEventListener('resize', onResize);
   }, []);
 
-  const maxIndex = Math.max(0, reviews.length - perView);
+  const maxIndex = Math.max(0, items.length - perView);
   const go = (dir: number) => setIndex((i) => (i + dir > maxIndex ? 0 : i + dir < 0 ? maxIndex : i + dir));
 
   useEffect(() => {
@@ -33,21 +45,20 @@ const HomeTestimonials = () => {
   return (
     <section className={styles.section}>
       <div className={styles.container}>
-        <SectionTitle
-          title="Hear from Our Happy Clients"
-          sub="Awesome quality and service! The exam help was accurate, private, and helped my self-confidence. Would recommend to anyone wanting great results."
-        />
+        <SectionTitle title={title} sub={sub} />
 
         <div className={styles.slider}>
           <button className={`${styles.nav} ${styles.prev}`} onClick={() => go(-1)} aria-label="Previous review"><ChevronLeftIcon /></button>
 
           <div className={styles.viewport}>
             <div className={styles.track} style={{ transform: `translateX(-${index * (100 / perView)}%)` }}>
-              {reviews.map((r) => (
-                <div key={r.name} className={styles.slide} style={{ flex: `0 0 ${100 / perView}%` }}>
+              {items.map((r, idx) => (
+                <div key={`${r.name}-${idx}`} className={styles.slide} style={{ flex: `0 0 ${100 / perView}%` }}>
                   <div className={styles.card}>
                     <div className={styles.avatar}>
-                      <Image src={r.image} alt={r.name} width={70} height={70} />
+                      {r.image
+                        ? <Image src={r.image} alt={r.name} width={70} height={70} />
+                        : <span className={styles.initial}>{r.name.charAt(0)}</span>}
                     </div>
                     <FormatQuoteIcon className={styles.quote} />
                     <p className={styles.text}>{r.text}</p>
@@ -55,7 +66,7 @@ const HomeTestimonials = () => {
                       {[...Array(5)].map((_, i) => <StarIcon key={i} />)}
                     </div>
                     <h3 className={styles.name}>{r.name}</h3>
-                    <span className={styles.location}>{r.location}</span>
+                    {r.location && <span className={styles.location}>{r.location}</span>}
                   </div>
                 </div>
               ))}

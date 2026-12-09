@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://allexamhelp.com'),
+  metadataBase: new URL('https://www.classtakerservice.com/'),
   title: "Class Taker Service",
   description: "Get expert assistance for your online courses, classes, and exams with Class Taker Service.",
   // Client ka Google Search Console verification code
@@ -27,9 +27,15 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  // TEMPORARY no-index: site is live for client review only. Set index/follow back to true after approval.
   robots: {
-    index: true,
-    follow: true,
+    index: false,
+    follow: false,
+    nocache: true,
+    googleBot: {
+      index: false,
+      follow: false,
+    },
   }
 };
 

@@ -4,11 +4,10 @@ import ChevronRightIcon from '@mui/icons-material/ChevronRight';
 import LocalPhoneIcon from '@mui/icons-material/LocalPhone';
 import EmailIcon from '@mui/icons-material/Email';
 import LeadForm from '@/share-component/lead_form/lead_form';
-import { certifications } from '@/container/certifications/certifications_data';
-import { subjects } from '@/container/subjects/subjects_data';
+import { services, subjects } from '@/container/pages/pages_data';
 import styles from './page_sidebar.module.scss';
 
-const certLinks = certifications.map((c) => ({ name: c.navName, url: `/${c.slug}/` }));
+const serviceLinks = services.map((c) => ({ name: c.navName, url: `/${c.slug}/` }));
 const subjectLinks = subjects.map((s) => ({ name: s.navName, url: `/${s.slug}/` }));
 
 const LinkBox = ({ title, items, activeUrl }: { title: string; items: { name: string; url: string }[]; activeUrl?: string }) => (
@@ -49,16 +48,16 @@ const PageSidebar = ({ activeUrl, variant = 'default' }: { activeUrl?: string; v
   <aside className={`${styles.sidebar} ${variant === 'blog' ? styles.static : ''}`}>
     {variant === 'blog' ? (
       <>
-        <LinkBox title="What Exams We Cover" items={certLinks} activeUrl={activeUrl} />
-        <LinkBox title="We Offer Exam Help Services" items={subjectLinks} activeUrl={activeUrl} />
+        <LinkBox title="Our Services" items={serviceLinks} activeUrl={activeUrl} />
+        <LinkBox title="Subjects We Cover" items={subjectLinks} activeUrl={activeUrl} />
         {formBox}
       </>
     ) : (
       <>
         {formBox}
         {contactBox}
-        <LinkBox title="Certifications" items={certLinks} activeUrl={activeUrl} />
-        <LinkBox title="Subjective Exams" items={subjectLinks} activeUrl={activeUrl} />
+        <LinkBox title="Our Services" items={serviceLinks} activeUrl={activeUrl} />
+        <LinkBox title="Subjects We Cover" items={subjectLinks} activeUrl={activeUrl} />
       </>
     )}
   </aside>

@@ -15,8 +15,7 @@ import SupportAgentOutlinedIcon from '@mui/icons-material/SupportAgentOutlined';
 import VerifiedUserOutlinedIcon from '@mui/icons-material/VerifiedUserOutlined';
 import CheckCircleIcon from '@mui/icons-material/CheckCircle';
 import LeadForm from '@/share-component/lead_form/lead_form';
-import { certifications } from '@/container/certifications/certifications_data';
-import { subjects } from '@/container/subjects/subjects_data';
+import { services as servicePages, subjects } from '@/container/pages/pages_data';
 import styles from './about_page.module.scss';
 
 const stats = [
@@ -42,7 +41,7 @@ const whyChoose = [
   { icon: <VerifiedUserOutlinedIcon />, title: 'Integrity & Quality', desc: 'Professional academic help from experts across all academic fields.' },
 ];
 
-const coverLinks = [...subjects, ...certifications].map((c) => ({ name: `${c.examName} Exam`, url: `/${c.slug}/` }));
+const coverLinks = [...servicePages, ...subjects].map((c) => ({ name: c.navName, url: `/${c.slug}/` }));
 
 const AboutPage = () => (
   <>

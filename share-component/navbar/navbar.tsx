@@ -7,8 +7,7 @@ import {
   KeyboardArrowDown, School, Home as HomeIcon, ContactMail, RateReview, Article,
   Close as CloseIcon, Menu as MenuIcon, AutoStories
 } from '@mui/icons-material';
-import { certifications } from '@/container/certifications/certifications_data';
-import { subjects as subjectPages } from '@/container/subjects/subjects_data';
+import { services as servicePages, subjects as subjectPages } from '@/container/pages/pages_data';
 import styles from './navbar.module.scss';
 
 const Navbar = () => {
@@ -16,7 +15,7 @@ const Navbar = () => {
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const pathname = usePathname();
 
-  const services = certifications.map((c) => ({ name: c.navName, url: `/${c.slug}/` }));
+  const services = servicePages.map((c) => ({ name: c.navName, url: `/${c.slug}/` }));
   const subjects = subjectPages.map((s) => ({ name: s.navName, url: `/${s.slug}/` }));
 
   const handleDrawerToggle = () => {
@@ -57,10 +56,10 @@ const Navbar = () => {
                 Home
               </Link>
 
-              {/* Certifications Dropdown */}
+              {/* Services Dropdown */}
               <div className={styles.navItem} onMouseEnter={() => setOpenDropdown('ser')} onMouseLeave={() => setOpenDropdown(null)}>
                 <span className={`${styles.dropdownLabel} ${services.some(s => isActive(s.url)) ? styles.activeText : ''}`}>
-                  Certifications <KeyboardArrowDown className={styles.arrowIcon} />
+                  Services <KeyboardArrowDown className={styles.arrowIcon} />
                 </span>
                 <ul className={`${styles.columnMenu} ${openDropdown === 'ser' ? styles.show : ''}`}>
                   {services.map((item) => (
@@ -74,7 +73,7 @@ const Navbar = () => {
               {/* Subjects Dropdown */}
               <div className={styles.navItem} onMouseEnter={() => setOpenDropdown('sub')} onMouseLeave={() => setOpenDropdown(null)}>
                 <span className={`${styles.dropdownLabel} ${subjects.some(s => isActive(s.url)) ? styles.activeText : ''}`}>
-                  Subjective Exams <KeyboardArrowDown className={styles.arrowIcon} />
+                  Subjects <KeyboardArrowDown className={styles.arrowIcon} />
                 </span>
                 <ul className={`${styles.columnMenu} ${openDropdown === 'sub' ? styles.show : ''}`}>
                   {subjects.map((sub) => (
@@ -125,7 +124,7 @@ const Navbar = () => {
               </li>
 
               <li className={`${styles.mobileListItem} ${services.some(s => isActive(s.url)) ? styles.mobActive : ''}`} onClick={() => handleDropdown('ser')}>
-                <div className={styles.labelWithIcon}><School /> Certifications</div>
+                <div className={styles.labelWithIcon}><School /> Services</div>
                 <KeyboardArrowDown sx={{ color: '#000', transform: openDropdown === 'ser' ? 'rotate(180deg)' : 'none', transition: '0.3s' }} />
               </li>
               <div className={`overflow-hidden transition-all duration-300 ${openDropdown === 'ser' ? 'max-h-[1000px]' : 'max-h-0'}`}>
@@ -141,7 +140,7 @@ const Navbar = () => {
               </div>
 
               <li className={`${styles.mobileListItem} ${subjects.some(s => isActive(s.url)) ? styles.mobActive : ''}`} onClick={() => handleDropdown('sub')}>
-                <div className={styles.labelWithIcon}><AutoStories /> Subjective Exams</div>
+                <div className={styles.labelWithIcon}><AutoStories /> Subjects</div>
                 <KeyboardArrowDown sx={{ color: '#000', transform: openDropdown === 'sub' ? 'rotate(180deg)' : 'none', transition: '0.3s' }} />
               </li>
               <div className={`overflow-hidden transition-all duration-300 ${openDropdown === 'sub' ? 'max-h-[1000px]' : 'max-h-0'}`}>
