@@ -13,7 +13,7 @@ import LeadForm from '@/share-component/lead_form/lead_form';
 import styles from './contact_page.module.scss';
 
 const contactInfo = [
-  { icon: <EmailOutlinedIcon />, label: 'Email', value: 'info@allexamhelp.com', href: 'mailto:info@allexamhelp.com' },
+  { icon: <EmailOutlinedIcon />, label: 'Email', value: 'info@classtakerservice.com', href: 'mailto:info@classtakerservice.com' },
   { icon: <PhoneInTalkOutlinedIcon />, label: 'Phone', value: '+1 212 347 6533', href: 'tel:+12123476533' },
   { icon: <LocationOnOutlinedIcon />, label: 'Location', value: '55 Main Street, 2nd Block, New York' },
   { icon: <AccessTimeIcon />, label: 'Availability', value: '24/7 Support' },

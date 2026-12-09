@@ -23,15 +23,15 @@ const policies = [
 
 const contacts = [
   { icon: <PhoneInTalkOutlined fontSize="small" />, text: "+1 212 347 6533", href: "tel:+12123476533" },
-  { icon: <EmailOutlined fontSize="small" />, text: "info@allexamhelp.com", href: "mailto:info@allexamhelp.com" },
+  { icon: <EmailOutlined fontSize="small" />, text: "info@classtakerservice.com", href: "mailto:info@classtakerservice.com" },
   { icon: <LocationOnOutlined fontSize="small" />, text: "55 Main Street, 2nd Block, New York" },
 ];
 
 const socials = [
-  { href: "https://www.facebook.com/p/All-Exam-Help-61565603774858/?_rdc=2&_rdr#", icon: <Facebook sx={{ fontSize: 16 }} />, label: "Facebook" },
-  { href: "https://www.youtube.com/channel/UCl374uHuik09T7e5Uw_N64Q", icon: <YouTube sx={{ fontSize: 16 }} />, label: "YouTube" },
-  { href: "https://www.pinterest.com/allexamhelp0/", icon: <Pinterest sx={{ fontSize: 16 }} />, label: "Pinterest" },
-  { href: "https://www.instagram.com/all_exam_help/", icon: <Instagram sx={{ fontSize: 16 }} />, label: "Instagram" },
+  { href: "#", icon: <Facebook sx={{ fontSize: 16 }} />, label: "Facebook" },
+  { href: "#", icon: <YouTube sx={{ fontSize: 16 }} />, label: "YouTube" },
+  { href: "#", icon: <Pinterest sx={{ fontSize: 16 }} />, label: "Pinterest" },
+  { href: "#", icon: <Instagram sx={{ fontSize: 16 }} />, label: "Instagram" },
 ];
 
 const linkCls = "flex items-center gap-1 text-white hover:text-[#9DB8F2] transition-colors text-[13px]";

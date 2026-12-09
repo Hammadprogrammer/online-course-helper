@@ -52,7 +52,7 @@ const page = () => (
 
     <h2>10. Unmatched Customer Support</h2>
     <p>We are of the opinion that great service does not begin and end with the exam. This is why we provide our customers with unparalleled customer service during the entire process. We also have a support team ready to answer your questions and to discuss your concerns with you before, during, and after the exam. We stay in touch to update you on the progress, so you are fully informed, and you experience no worries whatsoever. We strive to develop a working relationship with trust and reliability so that we become your partner whenever you have any future academic requirements. You are not a client with Class Taker Service; you are a partner in success.</p>
-    <p>If you have questions about these Terms and Conditions, please contact us through our <Link href="/contact/">contact page</Link> or <a href="mailto:info@allexamhelp.com">Email support</a>.</p>
+    <p>If you have questions about these Terms and Conditions, please contact us through our <Link href="/contact/">contact page</Link> or <a href="mailto:info@classtakerservice.com">Email support</a>.</p>
   </PolicyLayout>
 )
 

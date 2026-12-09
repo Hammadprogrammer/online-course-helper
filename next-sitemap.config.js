@@ -1,6 +1,6 @@
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
-  siteUrl: 'https://allexamhelp.com',
+  siteUrl: 'https://classtakerservice.com',
   generateRobotsTxt: true,
   outDir: 'out',
   trailingSlash: true,

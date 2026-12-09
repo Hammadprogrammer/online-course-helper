@@ -2,8 +2,8 @@ RewriteEngine On
 
 # 1. Force HTTPS and Remove WWW (Sahi Hai)
 RewriteCond %{HTTPS} off [OR]
-RewriteCond %{HTTP_HOST} ^www\.allexamhelp\.com [NC]
-RewriteRule ^(.*)$ https://allexamhelp.com/$1 [L,R=301]
+RewriteCond %{HTTP_HOST} ^www\.classtakerservice\.com [NC]
+RewriteRule ^(.*)$ https://classtakerservice.com/$1 [L,R=301]
 
 # 2. Redirect index.php to Home Page
 # WordPress ki purani entry ko khatam karne ke liye

@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.classtakerservice.com/'),
+  metadataBase: new URL('https://classtakerservice.com'),
   title: "Class Taker Service",
   description: "Get expert assistance for your online courses, classes, and exams with Class Taker Service.",
   // Client ka Google Search Console verification code

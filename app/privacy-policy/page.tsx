@@ -51,7 +51,7 @@ const page = () => (
     <p>We can always change or amend this privacy policy. Among the major changes, we will inform you of the existence of the new policy by publishing it on our site. The fact that you are still using our services after we make any changes suggests that you have accepted the policy as updated.</p>
 
     <h2>Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy or your data, please <Link href="/contact/">contact our support team</Link> or email us at <a href="mailto:info@allexamhelp.com">info@allexamhelp.com</a>.</p>
+    <p>If you have any questions about this Privacy Policy or your data, please <Link href="/contact/">contact our support team</Link> or email us at <a href="mailto:info@classtakerservice.com">info@classtakerservice.com</a>.</p>
   </PolicyLayout>
 )
 

@@ -39,7 +39,7 @@ const contactBox = (
     <h3 className={styles.sideTitle}>Contact Us</h3>
     <div className={styles.sideBody}>
       <a href="tel:+12123476533" className={styles.contactLink}><LocalPhoneIcon /> +1 212 347 6533</a>
-      <a href="mailto:info@allexamhelp.com" className={styles.contactLink}><EmailIcon /> info@allexamhelp.com</a>
+      <a href="mailto:info@classtakerservice.com" className={styles.contactLink}><EmailIcon /> info@classtakerservice.com</a>
     </div>
   </div>
 );
