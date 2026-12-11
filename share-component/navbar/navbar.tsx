@@ -7,16 +7,19 @@ import {
   KeyboardArrowDown, School, Home as HomeIcon, ContactMail, RateReview, Article,
   Close as CloseIcon, Menu as MenuIcon, AutoStories
 } from '@mui/icons-material';
-import { services as servicePages, subjects as subjectPages } from '@/container/pages/pages_data';
 import styles from './navbar.module.scss';
 
-const Navbar = () => {
+export interface NavItem { name: string; url: string }
+
+interface NavbarProps {
+  services: NavItem[];
+  subjects: NavItem[];
+}
+
+const Navbar = ({ services, subjects }: NavbarProps) => {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const pathname = usePathname();
-
-  const services = servicePages.map((c) => ({ name: c.navName, url: `/${c.slug}/` }));
-  const subjects = subjectPages.map((s) => ({ name: s.navName, url: `/${s.slug}/` }));
 
   const handleDrawerToggle = () => {
     setMobileOpen(!mobileOpen);

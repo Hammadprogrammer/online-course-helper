@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true, // Static images ko load karne ke liye zaroori hai
   },
+  experimental: {
+    optimizePackageImports: ['@mui/icons-material', '@mui/material'],
+  },
 };
 
 export default nextConfig;

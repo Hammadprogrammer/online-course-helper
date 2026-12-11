@@ -26,7 +26,6 @@
   --color-brand-accent: var(--brand-accent);
   --color-brand-accent-strong: var(--brand-accent-strong);
   --font-sans: var(--font-poppins);
-  --font-mono: var(--font-geist-mono);
 }
 
 body {
