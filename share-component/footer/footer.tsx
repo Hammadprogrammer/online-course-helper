@@ -13,7 +13,8 @@ const quickLinks = [
   { name: "About", url: "/about/" },
   { name: "Reviews", url: "/reviews/" },
   { name: "Contact", url: "/contact/" },
-  { name: "Blogs", url: "/blog/" },
+  // Blog disabled for now – rename app/_blog to app/blog and uncomment to re-enable
+  // { name: "Blogs", url: "/blog/" },
 ];
 
 const policies = [

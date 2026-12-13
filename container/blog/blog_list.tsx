@@ -6,7 +6,6 @@ import styles from './blog.module.scss';
 
 const BlogList = () => (
   <section className={styles.listSection}>
-    {posts.length === 0 && <p className={styles.empty}>New articles are coming soon. Please check back shortly.</p>}
     <div className={styles.grid}>
       {posts.map((p) => (
         <article key={p.slug} className={styles.card}>

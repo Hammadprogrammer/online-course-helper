@@ -4,8 +4,8 @@ import Link from 'next/link';
 import Logo from '@/share-component/logo/logo';
 import { usePathname } from 'next/navigation';
 import { 
-  KeyboardArrowDown, School, Home as HomeIcon, ContactMail, RateReview, Article,
-  Close as CloseIcon, Menu as MenuIcon, AutoStories
+  KeyboardArrowDown, School, Home as HomeIcon, ContactMail, RateReview,
+  Close as CloseIcon, Menu as MenuIcon, AutoStories // Article (re-add for Blog link)
 } from '@mui/icons-material';
 import styles from './navbar.module.scss';
 
@@ -31,7 +31,8 @@ const Navbar = ({ services, subjects }: NavbarProps) => {
   const simpleLinks = [
     { name: "Contact", url: "/contact/", icon: <ContactMail /> },
     { name: "Reviews", url: "/reviews/", icon: <RateReview /> },
-    { name: "Blog", url: "/blog/", icon: <Article /> },
+    // Blog disabled for now – rename app/_blog to app/blog and uncomment to re-enable
+    // { name: "Blog", url: "/blog/", icon: <Article /> },
   ];
 
   const isActive = (path: string) => {

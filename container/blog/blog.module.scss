@@ -13,14 +13,6 @@
   @media (max-width: 560px) { grid-template-columns: 1fr; }
 }
 
-.empty {
-  max-width: 1050px;
-  margin: 0 auto;
-  text-align: center;
-  font-size: 16px;
-  color: #524D4D;
-}
-
 .card {
   display: flex;
   flex-direction: column;
