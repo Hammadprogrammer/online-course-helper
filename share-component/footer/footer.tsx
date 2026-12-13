@@ -24,7 +24,7 @@ const policies = [
 
 const contacts: { icon: React.ReactNode; text: string; href?: string; external?: boolean }[] = [
   { icon: <PhoneInTalkOutlined fontSize="small" />, text: "+1 212 347 6533", href: "tel:+12123476533" },
-  { icon: <WhatsApp fontSize="small" />, text: "WhatsApp: +1 212 347 6533", href: WHATSAPP_URL, external: true },
+  { icon: <WhatsApp fontSize="small" />, text: "WhatsApp: +1 202 988 6586", href: WHATSAPP_URL, external: true },
   { icon: <EmailOutlined fontSize="small" />, text: "info@classtakerservice.com", href: "mailto:info@classtakerservice.com" },
   { icon: <LocationOnOutlined fontSize="small" />, text: "55 Main Street, 2nd Block, New York" },
 ];
