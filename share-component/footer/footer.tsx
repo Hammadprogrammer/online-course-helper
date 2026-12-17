@@ -3,7 +3,7 @@ import React from 'react';
 import Link from 'next/link';
 import Logo from '@/share-component/logo/logo';
 import {
-  Facebook, YouTube, Pinterest, Instagram, ChevronRight,
+  Facebook, Instagram, ChevronRight,
   PhoneInTalkOutlined, EmailOutlined, LocationOnOutlined, WhatsApp
 } from '@mui/icons-material';
 import { WHATSAPP_URL } from '@/share-component/whatsapp_button/whatsapp_button';
@@ -31,10 +31,8 @@ const contacts: { icon: React.ReactNode; text: string; href?: string; external?:
 ];
 
 const socials = [
-  { href: "#", icon: <Facebook sx={{ fontSize: 16 }} />, label: "Facebook" },
-  { href: "#", icon: <YouTube sx={{ fontSize: 16 }} />, label: "YouTube" },
-  { href: "#", icon: <Pinterest sx={{ fontSize: 16 }} />, label: "Pinterest" },
-  { href: "#", icon: <Instagram sx={{ fontSize: 16 }} />, label: "Instagram" },
+  { href: "https://www.facebook.com/classtakerservice", icon: <Facebook sx={{ fontSize: 16 }} />, label: "Facebook" },
+  { href: "https://www.instagram.com/classtakerservice/", icon: <Instagram sx={{ fontSize: 16 }} />, label: "Instagram" },
 ];
 
 const linkCls = "flex items-center gap-1 text-white hover:text-[#9DB8F2] transition-colors text-[13px]";
@@ -56,9 +54,9 @@ const Footer = () => {
             </p>
             <div className="flex gap-2.5">
               {socials.map((s) => (
-                <Link key={s.label} href={s.href} aria-label={s.label} className="w-8 h-8 flex items-center justify-center rounded-full border border-white text-white hover:bg-[#E3ECFF] hover:border-[#E3ECFF] hover:text-[#0B1F4D] transition-colors">
+                <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label} className="w-8 h-8 flex items-center justify-center rounded-full border border-white text-white hover:bg-[#E3ECFF] hover:border-[#E3ECFF] hover:text-[#0B1F4D] transition-colors">
                   {s.icon}
-                </Link>
+                </a>
               ))}
             </div>
           </div>
