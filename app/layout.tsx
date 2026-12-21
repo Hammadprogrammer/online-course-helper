@@ -24,6 +24,11 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://www.classtakerservice.com'),
   title: "Class Taker Service",
   description: "Get expert assistance for your online courses, classes, and exams with Class Taker Service.",
+  icons: {
+    icon: "/cts.png",
+    shortcut: "/cts.png",
+    apple: "/cts.png",
+  },
   // Client ka Google Search Console verification code
   verification: {
     google: "tb5vCaaA-1QZa5waVrYw6cfZxxr6DFcmBxG1pAXtx0c",
