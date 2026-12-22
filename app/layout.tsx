@@ -13,6 +13,26 @@ const TAWK_SRC = "https://embed.tawk.to/6b1b71bea176bc43c45cf2aa/1k9hj8k3b";
 const navServices = services.map((c) => ({ name: c.navName, url: `/${c.slug}/` }));
 const navSubjects = subjects.map((s) => ({ name: s.navName, url: `/${s.slug}/` }));
 
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Class Taker Service",
+  alternateName: "Class Taker Service",
+  url: "https://www.classtakerservice.com/",
+  logo: "https://www.classtakerservice.com/cts.png",
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+12029886586",
+    contactType: "customer service",
+    areaServed: "US",
+    availableLanguage: "en",
+  },
+  sameAs: [
+    "https://www.facebook.com/classtakerservice",
+    "https://www.instagram.com/classtakerservice/",
+  ],
+};
+
 const poppins = Poppins({
   variable: "--font-poppins",
   subsets: ["latin"],
@@ -56,6 +76,12 @@ export default function RootLayout({
   return (
     <html lang="en-US">
       <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationSchema),
+          }}
+        />
       </head>
       <body
         className={`${poppins.variable} antialiased`}
